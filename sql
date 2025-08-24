@@ -73,3 +73,7 @@ unlogged table my_table;  # buffered writes, faster inserts, no WAL
 postgres restful API # 
 
 # extensions
+
+
+
+# add workspace
