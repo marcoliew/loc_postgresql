@@ -59,3 +59,17 @@ docker exec -it pg-primary bash
 # trouble shooting
 
 docker logs pg-primary --tail 100
+
+
+# login 
+psql -h localhost -U admin -d testdb
+
+
+# BAU
+select cron.schedule('0 0 * * *', $$INSERT INTO my_table (col1, col2) VALUES ('value1', 'value2');$$);
+
+unlogged table my_table;  # buffered writes, faster inserts, no WAL
+
+postgres restful API # 
+
+# extensions
